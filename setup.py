@@ -10,7 +10,7 @@ setup(
     name="sistema-pesagem-veiculos",
     version="1.0.0",
     author="Sistema de Pesagem",
-    author_email="contato@sistema-balanca.com",
+    author_email="joabjjs@gmail.com",
     description="Sistema completo para pesagem de veículos com interface moderna",
     long_description=long_description,
     long_description_content_type="text/markdown",

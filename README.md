@@ -186,8 +186,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 Para suporte técnico ou dúvidas:
 
-- 📧 Email: joab.jhones@exemplo.com
-- 📱 WhatsApp: (81) 99999-9999
+- 📧 Email: joabjjs@gmail.com
+- 📱 WhatsApp: (81) 99762-0254
 - 🌐 GitHub: https://github.com/JoabJhones
 
 ## 🏆 Reconhecimentos

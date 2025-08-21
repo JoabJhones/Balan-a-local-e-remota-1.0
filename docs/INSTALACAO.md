@@ -201,8 +201,8 @@ Faça backup dos arquivos:
 ## 📞 Suporte
 
 Para dúvidas sobre instalação:
-- 📧 Email: joab.jhones@exemplo.com
-- 📱 WhatsApp: (81) 99999-9999
+- 📧 Email: joabjjs@gmail.com
+- 📱 WhatsApp: (81) 99762-0254
 - 🌐 Documentação: [GitHub Wiki](https://github.com/JoabJhones/Balan-a-local-e-remota-1.0/wiki)
 
 ---

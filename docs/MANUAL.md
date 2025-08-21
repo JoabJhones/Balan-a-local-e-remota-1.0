@@ -292,8 +292,8 @@ Ao entrar em contato, tenha em mãos:
 
 ### Canais de Suporte
 
-- 📧 Email: suporte@sistema-balanca.com
-- 📱 WhatsApp: (81) 99999-9999
+- 📧 Email: joabjjs@gmail.com
+- 📱 WhatsApp: (81) 99762-0254
 - 🌐 GitHub Issues: Para bugs e melhorias
 - 📖 Documentação: Wiki do projeto
 
